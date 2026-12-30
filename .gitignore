@@ -1,0 +1,10 @@
+node_modules
+dist
+.vercel
+.env*
+!.env.example
+tests/e2e/shots
+.playwright-mcp
+
+# 실제 참석자 명단은 커밋하지 않아요
+명단.csv
